@@ -16,7 +16,7 @@ A sleek and responsive **Food Delivery Website** built with **HTML, CSS, and Jav
 
 ### 🌐 Live Demo
 
-**Deploy Link:** [Add your deployed website link here]
+https://priyanshu-krs.github.io/Food-delivery-company-website/
 
 ### 👨‍💻 Developer
 
